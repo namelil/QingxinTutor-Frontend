@@ -17,6 +17,7 @@ export interface ApiResult<T> {
   data: T
 }
 
+// post method
 export async function postFile(endpoint: string, fileUrl: string): Promise<boolean> {
   let context = getAppContext() as common.UIAbilityContext;
   let cacheDir = context.cacheDir;

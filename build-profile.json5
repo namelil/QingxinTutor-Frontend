@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Wlc\\.ohos\\config\\default_QingxinHomeTutor_2iRUHKbSuNztnDJJO1HMXrqhyWAeXe7pI4-JM0QPK8k=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B05CF9B44F44070A1044AA2B026B7C144F72ACAD22E84E5A54F7BFEDA03FA565FE3FD72F3D640BE",
+          "profile": "C:\\Users\\Wlc\\.ohos\\config\\default_QingxinHomeTutor_2iRUHKbSuNztnDJJO1HMXrqhyWAeXe7pI4-JM0QPK8k=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Wlc\\.ohos\\config\\default_QingxinHomeTutor_2iRUHKbSuNztnDJJO1HMXrqhyWAeXe7pI4-JM0QPK8k=.p12",
+          "storePassword": "0000001B2A8E50AE1AC7BBE2C64D7FF9E6237126A14205B8E4836A75D144443B4C9EC215D468607C8944DA"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.1.1(19)",
+        "compatibleSdkVersion": "5.1.1(19)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

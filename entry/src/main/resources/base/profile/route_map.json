@@ -1,0 +1,292 @@
+{
+  "routerMap": [
+    {
+      "name": "LoginPage",
+      "pageSourceFile": "src/main/ets/pages/LoginPage.ets",
+      "buildFunction": "LoginPageBuilder",
+      "data": {
+        "description" : "this is LoginPage"
+      }
+    },
+    {
+      "name": "AdminPage",
+      "pageSourceFile": "src/main/ets/pages/AdminPage.ets",
+      "buildFunction": "AdminPageBuilder",
+      "data": {
+        "description" : "this is AdminPage"
+      }
+    },
+    {
+      "name": "ResetPasswordPage",
+      "pageSourceFile": "src/main/ets/features/user/ResetPasswordPage.ets",
+      "buildFunction": "ResetPasswordPageBuilder",
+      "data": {
+        "description" : "this is ResetPasswordPage"
+      }
+    },
+    {
+      "name": "TeacherPage",
+      "pageSourceFile": "src/main/ets/pages/TeacherPage.ets",
+      "buildFunction": "TeacherPageBuilder",
+      "data": {
+        "description" : "this is TeacherPage"
+      }
+    },
+    {
+      "name": "MainPage",
+      "pageSourceFile": "src/main/ets/pages/MainPage.ets",
+      "buildFunction": "MainPageBuilder",
+      "data": {
+        "description" : "this is MainPage"
+      }
+    },
+    {
+      "name": "RegisterPage",
+      "pageSourceFile": "src/main/ets/features/user/RegisterPage.ets",
+      "buildFunction": "RegisterPageBuilder",
+      "data": {
+        "description" : "this is RegisterPage"
+      }
+    },
+    {
+      "name": "RegisterStudentPage",
+      "pageSourceFile": "src/main/ets/features/user/RegisterStudentPage.ets",
+      "buildFunction": "RegisterStudentPageBuilder",
+      "data": {
+        "description" : "this is RegisterStudentPage"
+      }
+    },
+    {
+      "name": "RegisterTeacherPage",
+      "pageSourceFile": "src/main/ets/features/user/RegisterTeacherPage.ets",
+      "buildFunction": "RegisterTeacherPageBuilder",
+      "data": {
+        "description" : "this is RegisterTeacherPage"
+      }
+    },
+    {
+      "name": "ChatDetailPage",
+      "pageSourceFile": "src/main/ets/pages/ChatDetailPage.ets",
+      "buildFunction": "ChatDetailPageBuilder",
+      "data": {
+        "description" : "this is TeacherPage"
+      }
+    },
+    {
+      "name": "NotificationPage",
+      "pageSourceFile": "src/main/ets/features/message/NotificationPage.ets",
+      "buildFunction": "NotificationPageBuilder",
+      "data": {
+        "description" : "this is NotificationPage"
+      }
+    },
+    {
+      "name": "NotificationDetailPage",
+      "pageSourceFile": "src/main/ets/features/message/NotificationDetailPage.ets",
+      "buildFunction": "NotificationDetailPageBuilder",
+      "data": {
+        "description" : "this is NotificationDetailPage"
+      }
+    },
+    {
+      "name": "ProfilePage",
+      "pageSourceFile": "src/main/ets/features/mine/ProfilePage.ets",
+      "buildFunction": "ProfilePageBuilder",
+      "data": {
+        "description" : "this is ProfilePage"
+      }
+    },
+    {
+      "name": "TeacherProfilePage",
+      "pageSourceFile": "src/main/ets/features/mine/TeacherProfilePage.ets",
+      "buildFunction": "TeacherProfilePageBuilder",
+      "data": {
+        "description" : "this is TeacherProfilePage"
+      }
+    },
+    {
+      "name": "TeacherCommentPage",
+      "pageSourceFile": "src/main/ets/features/mine/TeacherCommentPage.ets",
+      "buildFunction": "TeacherCommentPageBuilder",
+      "data": {
+        "description" : "this is TeacherCommentPage"
+      }
+    },
+    {
+      "name": "OrderPage",
+      "pageSourceFile": "src/main/ets/features/mine/OrderPage.ets",
+      "buildFunction": "OrderPageBuilder",
+      "data": {
+        "description" : "this is OrderPage"
+      }
+    },
+    {
+      "name": "OrderDetailPage",
+      "pageSourceFile": "src/main/ets/pages/OrderDetailPage.ets",
+      "buildFunction": "OrderDetailPageBuilder",
+      "data": {
+        "description" : "this is OrderPage"
+      }
+    },
+    {
+      "name": "CreateOrderPage",
+      "pageSourceFile": "src/main/ets/pages/CreateOrderPage.ets",
+      "buildFunction": "CreateOrderPageBuilder",
+      "data": {
+        "description" : "this is OrderPage"
+      }
+    },
+    {
+      "name": "WalletPage",
+      "pageSourceFile": "src/main/ets/features/mine/WalletPage.ets",
+      "buildFunction": "WalletPageBuilder",
+      "data": {
+        "description" : "this is WalletPage"
+      }
+    },
+    {
+      "name": "RechargeRecordsPage",
+      "pageSourceFile": "src/main/ets/features/recharge/RechargeRecordsPage.ets",
+      "buildFunction": "RechargeRecordsPageBuilder",
+      "data": {
+        "description" : "this is RechargeRecordsPage"
+      }
+    },
+    {
+      "name": "RechargeDetailPage",
+      "pageSourceFile": "src/main/ets/features/recharge/RechargeDetailPage.ets",
+      "buildFunction": "RechargeDetailPageBuilder",
+      "data": {
+        "description" : "this is RechargeDetailPage"
+      }
+    },
+    {
+      "name": "RechargeWebPayPage",
+      "pageSourceFile": "src/main/ets/features/recharge/RechargeWebPayPage.ets",
+      "buildFunction": "RechargeWebPayPageBuilder",
+      "data": {
+        "description" : "this is RechargeWebPayPage"
+      }
+    },
+    {
+      "name": "VoucherPage",
+      "pageSourceFile": "src/main/ets/features/mine/VoucherPage.ets",
+      "buildFunction": "VoucherPageBuilder",
+      "data": {
+        "description" : "this is VoucherPage"
+      }
+    },
+    {
+      "name": "SelectVouchersPage",
+      "pageSourceFile": "src/main/ets/pages/SelectVouchersPage.ets",
+      "buildFunction": "SelectVouchersPageBuilder",
+      "data": {
+        "description" : "this is SelectVouchersPage"
+      }
+    },
+    {
+      "name": "ReservationPage",
+      "pageSourceFile": "src/main/ets/features/mine/ReservationPage.ets",
+      "buildFunction": "ReservationPageBuilder",
+      "data": {
+        "description" : "this is ReservationPage"
+      }
+    },
+    {
+      "name": "ReservationDetailPage",
+      "pageSourceFile": "src/main/ets/pages/ReservationDetailPage.ets",
+      "buildFunction": "ReservationDetailPageBuilder",
+      "data": {
+        "description" : "this is ReservationDetailPage"
+      }
+    },
+    {
+      "name": "ReviewPage",
+      "pageSourceFile": "src/main/ets/features/mine/ReviewPage.ets",
+      "buildFunction": "ReviewPageBuilder",
+      "data": {
+        "description" : "this is ReviewPage"
+      }
+    },
+    {
+      "name": "StudyPlanPage",
+      "pageSourceFile": "src/main/ets/features/mine/StudyPlanPage.ets",
+      "buildFunction": "StudyPlanPageBuilder",
+      "data": {
+        "description" : "this is StudyPlanPage"
+      }
+    },
+    {
+      "name": "SuggestionPage",
+      "pageSourceFile": "src/main/ets/features/mine/SuggestionPage.ets",
+      "buildFunction": "SuggestionPageBuilder",
+      "data": {
+        "description" : "this is SuggestionPage"
+      }
+    },
+    {
+      "name": "SettingPage",
+      "pageSourceFile": "src/main/ets/features/mine/SettingPage.ets",
+      "buildFunction": "SettingPageBuilder",
+      "data": {
+        "description" : "this is SettingPage"
+      }
+    },
+    {
+      "name": "AccountSecurityPage",
+      "pageSourceFile": "src/main/ets/features/setting/AccountSecurityPage.ets",
+      "buildFunction": "AccountSecurityPageBuilder",
+      "data": {
+        "description" : "this is AccountSecurityPage"
+      }
+    },
+    {
+      "name": "ChangePasswordPage",
+      "pageSourceFile": "src/main/ets/features/setting/ChangePasswordPage.ets",
+      "buildFunction": "ChangePasswordPageBuilder",
+      "data": {
+        "description" : "this is ChangePasswordPage"
+      }
+    },
+    {
+      "name": "CreateReviewPage",
+      "pageSourceFile": "src/main/ets/pages/CreateReviewPage.ets",
+      "buildFunction": "CreateReviewPageBuilder",
+      "data": {
+        "description" : "this is CreateReviewPage"
+      }
+    },
+    {
+      "name": "ReviewDetailPage",
+      "pageSourceFile": "src/main/ets/features/mine/ReviewDetailPage.ets",
+      "buildFunction": "ReviewDetailPageBuilder",
+      "data": {
+        "description" : "this is ReviewDetailPage"
+      }
+    },
+    {
+      "name": "EditStudyPlanPage",
+      "pageSourceFile": "src/main/ets/features/mine/EditStudyPlanPage.ets",
+      "buildFunction": "EditStudyPlanPageBuilder",
+      "data": {
+        "description" : "this is EditStudyPlanPage"
+      }
+    },
+    {
+      "name": "SuggestionDetailPage",
+      "pageSourceFile": "src/main/ets/features/mine/SuggestionDetailPage.ets",
+      "buildFunction": "SuggestionDetailPageBuilder",
+      "data": {
+        "description" : "this is SuggestionDetailPage"
+      }
+    },
+    {
+      "name": "InsightPage",
+      "pageSourceFile": "src/main/ets/features/mine/InsightPage.ets",
+      "buildFunction": "InsightPageBuilder",
+      "data": {
+        "description" : "this is InsightPage"
+      }
+    }
+  ]
+}
